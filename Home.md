@@ -8,6 +8,8 @@ This wiki contains the following pages:
   * [[Getting Started|Getting-Started]]
   * [[DataBase|DataBase]]
   * [[Kafka|Kafka]]
+      * [[KConsumer|KConsumer]]
+      * [[KProducer|KProducer]]
   * [[Rest|Rest]]
   * [[GraphQL|GraphQL]]
   * [[Assertions|Assertions]]
