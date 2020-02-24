@@ -8,20 +8,10 @@ This wiki contains the following pages:
 
   * [[Introduction]] - This page
   * [[Getting Started|Getting-Started]]
-  * [[DataBase and DataSource|DataBase-and-DataSource]]
-  * [[DSL API|DSL]]
-  * [[DAO API|DAO]]
-  * [[Modules Documentation|LibDocumentation]]
+  * [[DataBase|DataBase]]
+  * [[Kafka|Kafka]]
+  * [[Rest|Rest]]
+  * [[GraphQL|GraphQL]]
+  * [[Assertion|Assertion]]
+  * [[Logging|Logging]]
   * [[Frequently Asked Questions|FAQ]]
-  * [[Migration Guide|Migration-Guide]]
-
-
-Currently supported database dialects are:
-
-* PostgreSQL
-* MySQL
-* Oracle
-* SQLite  
-* H2
-* SQL Server
-* MariaDB
