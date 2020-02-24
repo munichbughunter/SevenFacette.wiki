@@ -3,6 +3,27 @@
 Simple usage is to wrap the value or property you are testing in `assertThat()` and call assertion methods on the result.
 
 ```kotlin
+class PersonTest {
+    val person = Person(name = "Bob", age = 18)
+
+    @Test
+    fun testName() {
+        assertThat(person.name).isEqualTo("Alice")
+        // -> expected:<["Alice"]> but was:<["Bob"]>
+    }
+
+    @Test
+    fun testAge() {
+        assertThat(person.age, "age").isGreaterThan(20)
+        // -> expected [age] to be greater than:<20> but was:<18>
+    }
+
+    @Test
+    fun testNameProperty() {
+        assertThat(person::name).isEqualTo("Alice")
+        // -> expected [name]:<["Alice"]> but was:<["Bob"]>
+    }
+}
 ```
 
 ### Nullability
