@@ -6,7 +6,7 @@ Welcome to the SevenFacette wiki! (:construction: Still under Construction :cons
 
 This wiki contains the following pages:
 
-  * [Introduction] - This page
+  * [[Introduction]] - This page
   * [[Getting Started|Getting-Started]]
   * [[DataBase and DataSource|DataBase-and-DataSource]]
   * [[DSL API|DSL]]
