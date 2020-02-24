@@ -6,7 +6,7 @@ This wiki contains the following pages:
 
   * [[Introduction|Home]] - This page
   * [[Getting Started|Getting-Started]]
-  * [[DataBase|Database]]
+  * [[DataBase|DataBase]]
   * [[Kafka|Kafka]]
   * [[Rest|Rest]]
   * [[GraphQL|GraphQL]]
