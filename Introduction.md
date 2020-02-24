@@ -4,7 +4,7 @@ Welcome to the SevenFacette wiki! (:construction: Still Under Construction :cons
 
 This wiki contains the following pages:
 
-  * [[Introduction]] - This page
+  * [[Introduction|Home]] - This page
   * [[Getting Started|Getting-Started]]
   * [[DataBase|Database]]
   * [[Kafka|Kafka]]
