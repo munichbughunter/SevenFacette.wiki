@@ -9,4 +9,3 @@
     * [[GraphQL|GraphQL]]
   * [[Assertions|Assertions]]
   * [[Frequently Asked Questions|FAQ]]
-  * [[Contributing|Contributing]]
