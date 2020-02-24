@@ -8,5 +8,4 @@
     * [[Rest|Rest]]
     * [[GraphQL|GraphQL]]
   * [[Assertions|Assertions]]
-  * [[Logging|Logging]]
   * [[Frequently Asked Questions|FAQ]]
