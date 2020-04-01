@@ -118,7 +118,7 @@ KProducer manualFlushProducer = producerTableConfig.createKProducer(false);
 manualFlushProducer.send("My cool test message");
 manualFlushProducer.flush()
 
-or when autoSend true
+or with autoSend true
 
 KProducer autoFlushProducer = producerTableConfig.createKProducer(true);
 autoFlushProducer.send("My cool test message");
