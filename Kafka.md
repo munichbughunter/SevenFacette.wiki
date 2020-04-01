@@ -28,14 +28,14 @@ This quick tour works with the following versions:
 
 The KConfig holds the basic Kafka configuration properties.
 
-bootstrapServer: 'localhost:9092'
-autoOffset: 'earliest' or 'latest'
-maxConsumingTime: 5L - Means the consumer should poll max five seconds for new messages
-saslConfig: default true. You can set it to false 
-saslMechanism: 'SCRAM-SHA-256'
-kafkaUser: 'username'
-kafkaPW: 'password' or 'token'
-kafkaProtocol: 'SASL_SSL' or 'PLAIN_TEXT'
+* bootstrapServer: 'localhost:9092'
+* autoOffset: 'earliest' or 'latest'
+* maxConsumingTime: 5L - Means the consumer should poll max five seconds for new messages
+* saslConfig: default true. You can set it to false 
+* saslMechanism: 'SCRAM-SHA-256'
+* kafkaUser: 'username'
+* kafkaPW: 'password' or 'token'
+* kafkaProtocol: 'SASL_SSL' or 'PLAIN_TEXT'
 
 ```JVM
 KConfig basicKafkaConfig = new KConfig(); 
@@ -51,7 +51,8 @@ kafkaConfig.setKafkaProtocol("KAFKA_PROTOCOL");
 ## KTableTopicConfig
 
 The KTableTopicConfig holds the KConfig configuration plus the specific table topic.
-topic: 'topicName'
+
+* topic: 'topicName'
 
 ```JVM
 KTableTopicConfig tableTopicConfig = new KTableTopicConfig(kafkaConfig);
