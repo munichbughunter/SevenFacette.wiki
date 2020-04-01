@@ -3,7 +3,7 @@ To be able to send requests to a backend you need a class that inherits from the
 ```
 public class MyClient extends GenericHttpClient {
   public MyClient() {
-    super.setUrl(new Url().baseUrl("localhost").port(8080).build();
+    this.setUrl(new Url().baseUrl("localhost").port(8080).build();
   }
   
   // All functions for requests go here
@@ -21,14 +21,14 @@ The Url-object consists of four parts: protocol://baseUrl:port/path
 Authentication can be added to the client before it is built.
 ```
 Authentication base = new BasicAuth("userName", "password");
-super.setUrl(/../).setAuthentication(base).build();
+this.setUrl(/../).setAuthentication(base).build();
 ```
 Currently only basicAuth is supported
 
 ## Proxy
 A proxy can be added to the client before it is built. It needs a string host and an integer port
 ```
-super.setUrl(/../).setProxy("host", port).build();
+this.setUrl(/../).setProxy("host", port).build();
 ```
 
 ## Requests
@@ -53,13 +53,75 @@ To be able to send GraphQl you need to create some GraphQlContent:
 GraphQlContent content = new GraphQlContent("{yourQueryGoesHere}");
 ```
 
+## Headers
+All requests need a HttpHeader-object. This object is a mutable map that holds string keys and lists of string values.
+
 ## Response
 If the requests can be performed a HttpResponse-object will be returned. This object consists of
 * body 
 * status
 * headers
-The headers are a map of string keys and list of string values
+The headers are a map of string keys and lists of string values
 
 ## Example
+First create a client
+```
+public class MyClient extends GenericHttpClient {
+  public MyClient() {
+    Authentication auth = new BasicAuth("my username", "my super secret password");
+    this.setUrl(new Url().baseUrl("localhost").port(3001))
+      .setProxy("localhost",8080)
+      .setAuthentication(auth)
+      .build();
+  }
+  
+  // Simple get requests
+  public HttpResponse getHealthStatus() {
+    return this.get("health", new HttpHeader());
+  }
 
+  // Send string content
+  public HttpResponse createNewData(String content) {
+    return this.post("new", content, new HttpHeader()); 
+  }
 
+  // Send graphQl content
+  public HttpResponse getDataByGraphQL(GraphQlContent content) {
+    return this.postGraphQl("graphql", content, new HttpHeader());
+  }
+}
+```
+
+Then the created client can be easily used for test creation:
+```
+public MyClientTest {
+  @Test
+  public checkHealthStatus() {
+    MyClient client = new MyClient();
+    HttpResponse response = client.getHealthStatus();
+
+    assertThat(HttpReponse.getStatus()).equals(200);
+    assertThat(HttpReponse.getBody()).equals("OK");
+  }
+
+  @Test
+  public checkNewDataCreation() {
+    MyClient client = new MyClient();
+    HttpResponse response = client.createNewData("My new data");
+    
+    assertThat(HttpReponse.getStatus()).equals(200);
+    assertThat(HttpReponse.getBody()).equals("MyNewID");
+  }
+
+  @Test
+  public checkGraphQLResponse() {
+    MyClient client = new MyClient();
+    GraphQlContent content = new GraphQlContent("{query:{id}}");
+    HttpResponse response = client.getDataByGraphQL(content);
+
+    assertThat(HttpReponse.getStatus()).equals(200);
+    assertThat(HttpReponse.getBody()).equals("{"id": "TestID"}");
+  }
+  
+}
+```
