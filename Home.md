@@ -11,7 +11,5 @@ This wiki contains the following pages:
       * [[KConsumer|KConsumer]]
       * [[KProducer|KProducer]]
   * [[HTTP|HTTP]]
-      * [[Rest|Rest]]      
-      * [[GraphQL|GraphQL]]
   * [[Assertions|Assertions]]
   * [[Frequently Asked Questions|FAQ]]
