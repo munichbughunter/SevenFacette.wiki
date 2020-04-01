@@ -2,7 +2,6 @@
   * [[Getting Started|Getting-Started]]
   * [[DataBase|DataBase]]
   * [[Kafka|Kafka]]
-    * [[KProducer|KProducer]]
   * [[HTTP|Http]]
   * [[Assertions|Assertions]]
   * [[Frequently Asked Questions|FAQ]]
