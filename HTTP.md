@@ -92,7 +92,7 @@ public class MyClient extends GenericHttpClient {
 }
 ```
 
-Then the created client can be easily used for test creation:
+The created client can then easily be used for test creation:
 ```
 public MyClientTest {
   @Test
