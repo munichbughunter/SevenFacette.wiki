@@ -7,7 +7,13 @@ The 7Facette Kafka implementation contains one class each for the overall functi
 
 This is the five-minute tour to get started with 7Facette for Kafka.
 
-Prerequisites: You must install and run Apache Kafka. Then you must grab the 7Facette-core JAR. The easiest way to do that is to declare a dependency in your build tool. The following example shows how to do so with Gradle:
+Prerequisites: You must install and run Apache Kafka. 
+Then you must grab the 7Facette core module. 
+The easiest way to do that is to declare a dependency in your build tool. The following example shows how to do so with Gradle:
+
+```JVM
+implementation("de.p7s1.qa:sevenfacette-jvm:core:0.1.0")
+```
 
 # Compatibility
 
