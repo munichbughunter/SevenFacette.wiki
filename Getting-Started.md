@@ -4,10 +4,12 @@
 
 ```
 repositories {
-  jcenter()
+	maven {
+		url  "https://dl.bintray.com/p7s1qa/sevenfacette-jvm"
+	}
 }
+
 dependencies {
-  compile("", "", "0.1.0")
+  implementation("de.p7s1.qa:sevenfacette-jvm:core:0.1.0")
 }
 ```
-### Maven
