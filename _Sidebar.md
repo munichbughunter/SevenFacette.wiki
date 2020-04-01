@@ -5,7 +5,5 @@
     * [[KConsumer|KConsumer]]
     * [[KProducer|KProducer]]
   * [[HTTP|Http]]
-    * [[Rest|Rest]]
-    * [[GraphQL|GraphQL]]
   * [[Assertions|Assertions]]
   * [[Frequently Asked Questions|FAQ]]
