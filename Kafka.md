@@ -1,6 +1,7 @@
 # Introduction
 
 This first part of the reference documentation is a high-level overview of 7Facette for Apache Kafka and the underlying concepts and some code snippets that can help you get up and running as quickly as possible.
+The 7Facette Kafka implementation contains one class each for the overall functionality for reading and writing from and to Kafka topics.
 
 # Quick Tour - Configuration and Initialization
 
@@ -102,7 +103,7 @@ consumer.waitForMessage(5000)
 
 ## KProducer
 
-The KProducer can also be created via KTableTopicConfig or directly via the KFactory.  
+The KProducer provides a single method for sending new messages to a previously configured Kafka topic. It can also be created via KTableTopicConfig or directly via the KFactory.  
 
 ```JVM
 KProducer autoFlushProducer = producerTableConfig.createKProducer(true);
