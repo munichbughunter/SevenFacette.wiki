@@ -4,9 +4,9 @@
 
 ```
 repositories {
-	maven {
-		url  "https://dl.bintray.com/p7s1qa/sevenfacette-jvm"
-	}
+    maven {
+        url "https://dl.bintray.com/p7s1qa/sevenfacette-jvm"
+    }
 }
 
 dependencies {
