@@ -11,6 +11,14 @@ public class MyClient extends GenericHttpClient {
 }
 ```
 
+## Timeouts
+Timeouts can be set via environment variables. The following timeouts are available:
+| Timeout                    | Default value | Environment variable       |
+|----------------------------|---------------|----------------------------|
+| Socket timeout             | 10_000 ms     | SOCKET_TIMEOUT             |
+| Connection timeout         | 10_000 ms     | CONNECTION_TIMEOUT         |
+| Connection request timeout | 10_000 ms     | CONNECTION_REQUEST_TIMEOUT |
+
 ## Url
 The Url-object consists of four parts: protocol://baseUrl:port/path
 * protocol: like http or https, javascript, ... http is the default which will be used if no other protocol is defined 
