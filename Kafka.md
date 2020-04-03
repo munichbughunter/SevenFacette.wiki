@@ -63,7 +63,7 @@ tableTopicConfig.setKafkaTopic("INGEST_TOPIC");
 
 ## KConsumer
 
-The KConsumer can be created via KTableTopicConfig or directly via the KFactory. Based on the maxConsumingTime (KConfig property) the consumer will poll for messages on the defined topic. 
+The KConsumer can be created via KTableTopicConfig or directly via the KFactory. Based on the maxConsumingTime (KConfig property) the consumer will poll for records on the defined topic. 
 
 ```JVM
 KConsumer consumer = tableTopicConfig.createKConsumer(true);
@@ -79,9 +79,15 @@ KConsumer consumer = tableTopicConfig.createKConsumer(false);
 consumer.consume();
 ```
 
-### Get consumed messages
+### Get consumed records
 
-The method getMessages() returns all consumed messages as ConcurrentLinkedQueue<String>.
+The consumer returns KRecords. KRecords holds the consumed data. 
+* key of the message
+* value of the message
+* offset
+* partition
+
+The method getMessages() returns all consumed records as ConcurrentLinkedQueue<KRecord>.
 ```JVM
 consumer.getMessages()
 ```
