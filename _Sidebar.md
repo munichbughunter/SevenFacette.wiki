@@ -1,5 +1,6 @@
   * [[Introduction|Home]]
   * [[Getting Started|Getting-Started]]
+  * [[Configuration|Configuration]]
   * [[DataBase|DataBase]]
   * [[Kafka|Kafka]]
   * [[HTTP|Http]]
