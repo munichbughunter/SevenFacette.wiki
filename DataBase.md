@@ -26,6 +26,12 @@ The DbStatements class encapsulates any type of SQL statements. The related sing
 DbStatements sqlStatements = new DbStatements();
 sqlStatements.add("SQL-Statement 1;");
 sqlStatements.add("SQL-Statement 2;");
+ 
+Execute sql queries without getting back a result set. Like Insert, Update and Delete statements
+
+dbConfig.executeQuery(sqlStatements);
+
+or when you expect a result set when you execute a Select statements 
 
 List<Map<String, Object>> dbResultSet = dbConfig.executeQuery(sqlStatements); 
 ```
