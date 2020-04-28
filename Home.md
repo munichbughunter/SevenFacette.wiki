@@ -9,5 +9,4 @@ This wiki contains the following pages:
   * [[DataBase|DataBase]]
   * [[Kafka|Kafka]]
   * [[HTTP|HTTP]]
-  * [[Assertions|Assertions]]
   * [[Frequently Asked Questions|FAQ]]
