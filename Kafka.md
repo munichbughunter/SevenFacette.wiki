@@ -12,7 +12,7 @@ Then you must grab the 7Facette core module.
 The easiest way to do that is to declare a dependency in your build tool. The following example shows how to do so with Gradle:
 
 ```JVM
-implementation("de.p7s1.qa:sevenfacette-jvm:core:0.1.0")
+implementation 'de.p7s1.qa.sevenfacette:core-jvm:0.1.0'
 ```
 
 # Compatibility
