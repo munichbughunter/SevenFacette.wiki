@@ -1,6 +1,6 @@
 ## Getting Started
 
-7Facette uses the standard database connectivity API (JDBC) to provide easy database access with a db script reader for reading and parsing sql files. The DbStatements class acts as a glue model between.
+7Facette uses the standard database connectivity API (JDBC) to provide easy database access with a db script reader for reading and parsing sql files. The DbStatements class acts as a glue model.
 
 ### DConfig
 Holds the basic Database configuration parameter
