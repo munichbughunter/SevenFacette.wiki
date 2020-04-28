@@ -2,3 +2,4 @@
 
 
 Use Spring Configuration... 
+For that see the example-spring module. 
