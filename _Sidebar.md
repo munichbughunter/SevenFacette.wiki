@@ -4,5 +4,4 @@
   * [[DataBase|DataBase]]
   * [[Kafka|Kafka]]
   * [[HTTP|Http]]
-  * [[Assertions|Assertions]]
   * [[Frequently Asked Questions|FAQ]]
