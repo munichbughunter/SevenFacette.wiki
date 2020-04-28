@@ -1,9 +1,14 @@
 ## Getting Started
 
-7Facette uses the standard database connectivity API (JDBC) to provide easy database access with several helper classes and a db script reader for reading and parsing sql files.
-The database module consists of two classes. The DbStatements class acts as a glue model between the two.
-* the sql script reader and parser
-* the execution helper classes
+7Facette uses the standard database connectivity API (JDBC) to provide easy database access with a db script reader for reading and parsing sql files. The DbStatements class acts as a glue model between.
+
+### DConfig
+Holds the basic Database configuration parameter
+
+
+```JVM
+implementation 'de.p7s1.qa.sevenfacette:core-jvm:0.1.0'
+```
 
 ### DbStatements
 
