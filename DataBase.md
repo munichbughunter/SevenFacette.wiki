@@ -4,16 +4,37 @@
 
 ### DConfig
 Holds the basic Database configuration parameter
-
+* dbDriver - Database driver
+* dbUrl - Database url
+* dbUser - Database user
+* dbPW - Database password
+* autoCommit - Auto commit after execution, default value is true 
 
 ```JVM
-implementation 'de.p7s1.qa.sevenfacette:core-jvm:0.1.0'
+DConfig dbConfig = new DConfig();
+dbConfig.setDbDriver("DB_DRIVER");
+dbConfig.setDbUrl("DB_URL");
+dbConfig.setDbUser("DB_USER");
+dbConfig.setDbPW("DB_PW");
 ```
 
-### DbStatements
+### Execute DbStatements
 
 The DbStatements class encapsulates any type of SQL statements. The related single objects are respectively treated as a block of statements. This means that if a DbStatements object contains more than one single statement, that these statements have to be executed directly one after the other. If detached statements are needed, use also multiple DbStatements objects.
 
+```JVM
+DbStatements sqlStatements = new DbStatements();
+sqlStatements.add("SQL-Statement 1;");
+sqlStatements.add("SQL-Statement 2;");
+
+List<Map<String, Object>> dbResultSet = dbConfig.executeQuery(sqlStatements); 
+```
+
 ### ScriptReader
 
-The sql ScriptReader and ScriptParser are used to generate DbStatements objects out of sql files. To generate a DbStatements object, initialize ScriptReader with the respective path of the SQL script and generate the DbStatement object by executing the getStatements(sqlScript: String) method. Pass the full name of the script here as a parameter. 
+The sql ScriptReader is used to generate DbStatements objects out of sql files. To generate a DbStatements object, initialize ScriptReader with the respective path of the SQL script and generate the DbStatement object by executing the getStatements(sqlScript: String) method. Pass the full name of the script here as a parameter. 
+
+```JVM
+DbStatements sqlStatements = new DbStatements();
+sqlStatements = new ScriptReader().getStatements("Path to SQL-File");
+```
