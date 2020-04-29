@@ -1,10 +1,11 @@
 Welcome to the 7Facette wiki! (:construction: Still Under Construction :construction:)
 
-#What is 7Facette?
+# What is 7Facette?
 
 7Facette is an open-source Kotlin multiplatform test automation library with support for JVM and already planned for JS and Kotlin Native. It is designed to provide a structure for developing higher quality automated acceptance and regression tests easier, faster and of course with more fun. So your team can hit the ground running and not have to waste time needlessly building and maintaining their own framework. It`s ideal for agile software delivery teams who want to collaborate around living documentation.
 
-# What Is 7Facette For?
+# What is 7Facette for?
+
 7Facette is designed to do the following:
 
 * Make E-2-E testing as easy as possible with its integration
@@ -14,6 +15,7 @@ Welcome to the 7Facette wiki! (:construction: Still Under Construction :construc
 * Execute rest and graphQL requests 
 
 # What problem does 7Facette solve?
+
 There is a setup phase in every project. In this phase you ask yourself: 
 * Which frameworks do you use?
 * How is the automation built?
