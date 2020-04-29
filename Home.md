@@ -6,6 +6,7 @@ This wiki contains the following pages:
 
   * [[Introduction|Home]] - This page
   * [[Getting Started|Getting-Started]]
+  * [[Configuration|Configuration]]
   * [[DataBase|DataBase]]
   * [[Kafka|Kafka]]
   * [[HTTP|HTTP]]
