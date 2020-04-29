@@ -1,6 +1,6 @@
 ## Facette Configuration
 ### Configuration File
-SevenFacette provides the possibility of using configuration files. In the resources root folder create a file called facetteConfig.yml. This YAML-file has the following structure:
+7Facette provides the possibility of using configuration files. In the resources root folder create a file called facetteConfig.yml. This YAML-file has the following structure:
 
 ```
 sevenFacette
@@ -56,5 +56,5 @@ In different cases, it is recommended to use environment properties, e.g. for us
 
 
 ## Spring Boot Configuration
-There is the possibility to combine SevenFacette and Spring Boot. In this case, Spring Boot reads the configuration. That means that the imports and environment variables will not be possible as described above. Use the Spring Boot configuration and map it to the SevenFacette configuration.
+There is the possibility to combine 7Facette and Spring Boot. In this case, Spring Boot reads the configuration. That means that the imports and environment variables will not be possible as described above. Use the Spring Boot configuration and map it to the 7Facette configuration.
 For that see the example-spring module.
