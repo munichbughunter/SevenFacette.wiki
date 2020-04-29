@@ -2,7 +2,8 @@
 ## Facette Configuration
 ### Configuration File
 SevenFacette provides the possibility of using configuration files. In the resources root folder create a file called facetteConfig.yml. This YAML-file has the following structure:
-`- sevenFacette
+
+```- sevenFacette
   - http:
     clients:
       clientName:
@@ -42,7 +43,7 @@ SevenFacette provides the possibility of using configuration files. In the resou
       path
   - custom:
     keyValuePairs
-`
+```
 
 
 
