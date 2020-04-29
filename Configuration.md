@@ -1,4 +1,4 @@
-## Facette Configuration
+## 7Facette Configuration
 ### Configuration File
 7Facette provides the possibility of using configuration files. In the resources root folder create a file called facetteConfig.yml. This YAML-file has the following structure:
 
