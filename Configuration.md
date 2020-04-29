@@ -3,8 +3,8 @@
 SevenFacette provides the possibility of using configuration files. In the resources root folder create a file called facetteConfig.yml. This YAML-file has the following structure:
 
 ```
-- sevenFacette
-  - http:
+sevenFacette
+  http:
     clients:
       clientName:
         connectionTimeout
@@ -21,7 +21,7 @@ SevenFacette provides the possibility of using configuration files. In the resou
         authentication:
           type
           multipleFieldsAccordingToTheAuthenticationType
-  - Kafka:
+  Kafka:
     bootstrap
     consumer:
       - name
@@ -33,7 +33,7 @@ SevenFacette provides the possibility of using configuration files. In the resou
         useSASLAuthentication
         saslUsername
         saslPassword
-  - database:
+  database:
     - name
       url
       driver
@@ -41,7 +41,7 @@ SevenFacette provides the possibility of using configuration files. In the resou
     - resources:
       name
       path
-  - custom:
+  custom:
     keyValuePairs
 ```
 
