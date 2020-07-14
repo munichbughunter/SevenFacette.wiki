@@ -1,1 +1,1 @@
-[enable-you]:/PTS_Logo.png
+[enable-you]:PTS_Logo.png
