@@ -1,1 +1,1 @@
-![enabling-you](/logo/PTS_Logo_small.png)
+![enabling-you](./logo/PTS_Logo_small)
