@@ -4,5 +4,5 @@
   * [[DataBase|DataBase]]
   * [[Kafka|Kafka]]
   * [[HTTP|Http]]
-  * [[Pragmatic UI automation|UI-Automation]]
+  * [[Pragmatic UI automation|Pragmatic UI Automation]]
   * [[Frequently Asked Questions|FAQ]]
