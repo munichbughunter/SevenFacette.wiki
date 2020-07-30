@@ -11,7 +11,7 @@ sevenFacette
         connectionRequestTimeout
         socketTimeout
         url:
-          baseurl
+          baseUrl
           port
           protocol
           path
