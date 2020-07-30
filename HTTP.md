@@ -75,14 +75,22 @@ The Url-object consists of four parts: protocol://baseUrl:port/path
 
 ## Authentication
 Authentication can be added to the client via the configuration file or by creating a Hashmap for the configuration.
-Currently, the only supported authentication type is basic.
 All authentications need a type-parameter so that they can be mapped to the corresponding authentication. The further fields are depending on the chosen authentication.
-* Basic
+Currently, the following authentication types are supported: 
+
+* basic
 ** username
 ** password
 ** realm (optional - default is "")
 ** sendWithoutRequest (optional - default is false)
-
+* oauth1
+** consumer_key
+** access_token
+** secret
+** sendWithoutRequest (optional - default is false)
+* oauth2
+** bearer
+** sendWithoutRequest (optional - default is false)
 ## Proxy
 A proxy can be set in the configuration file or as part of the manual configuration - see above.
 ```
