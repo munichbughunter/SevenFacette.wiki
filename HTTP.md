@@ -79,18 +79,18 @@ All authentications need a type-parameter so that they can be mapped to the corr
 Currently, the following authentication types are supported: 
 
 * basic
-** username
-** password
-** realm (optional - default is "")
-** sendWithoutRequest (optional - default is false)
+* * username
+* * password
+* * realm (optional - default is "")
+* * sendWithoutRequest (optional - default is false)
 * oauth1
-** consumer_key
-** access_token
-** secret
-** sendWithoutRequest (optional - default is false)
+* * consumer_key
+* * access_token
+* * secret
+* * sendWithoutRequest (optional - default is false)
 * oauth2
-** bearer
-** sendWithoutRequest (optional - default is false)
+* * bearer
+* * sendWithoutRequest (optional - default is false)
 ## Proxy
 A proxy can be set in the configuration file or as part of the manual configuration - see above.
 ```
