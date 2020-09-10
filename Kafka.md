@@ -8,7 +8,7 @@ The 7Facette Kafka implementation contains one class each for the overall functi
 This is the five-minute tour to get started with 7Facette for Kafka.
 
 Prerequisites: You must install and run Apache Kafka. 
-Then you must grab the 7Facette core module. Take a look at [Getting Started](https://github.com/p7s1-ctf/SevenFacette/wiki/Getting-Started)
+Then you must grab the 7Facette core module. Take a look at [Getting Started](https://github.com/p7s1-ctf/SevenFacette/wiki/Getting-Started).
 
 
 # Compatibility
