@@ -9,7 +9,7 @@ repositories {
     maven {
         url "https://dl.bintray.com/p7s1qa/sevenfacette-jvm"
     }
-    jcenter()
+    jcenter() // 7Facette use binaries from the jcenter so you have to add this as repository. 
 }
 
 dependencies {
