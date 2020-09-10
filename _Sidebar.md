@@ -5,4 +5,5 @@
   * [[Kafka|Kafka]]
   * [[HTTP|Http]]
   * [[Pragmatic UI automation|Pragmatic UI Automation]]
+  * [[Local Development | Local Development]]
   * [[Frequently Asked Questions|FAQ]]
