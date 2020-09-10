@@ -14,21 +14,7 @@ The 7Facette web module is a browser automation library. It is basically a Selen
 
 ## Installation
 
-To use the 7Facette web module you also need the core module. With the core you can read the configuration. 
-
-Gradle
-```
-repositories {
-    maven {
-        url "https://dl.bintray.com/p7s1qa/sevenfacette-jvm"
-    }
-}
-
-dependencies {
-    implementation 'de.p7s1.qa.sevenfacette:core-jvm:0.5.3'
-    implementation 'de.p7s1.qa.sevenfacette:web-jvm:0.5.3'
-}
-```
+To use the 7Facette web module you also need the core module. With the core you can read the configuration. To getting the binaries, take a look at the [Getting Started](https://github.com/p7s1-ctf/SevenFacette/wiki/Getting-Started)
 
 ## Configuration
 
