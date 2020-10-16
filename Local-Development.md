@@ -1,8 +1,28 @@
-# Docker container for a single node Kafka broker
+## Use package for local js test
+
+### Build the package
+
+If you change/ create functions in the js-part of the repository and you want to test the created changes locally perform the following steps:
+Run `gradle clean build -x test`.
+This results in a folder "build" in the root-folder. Inside this folder, you find a folder "js/packages". Inside this folder is a file "SevenFacette-core.js". This file contains all js-code created by the build and contains also all the changes.
+
+### Use the package
+
+Now create a new file inside the js-example-folder. Inside the file import the js-file and add the path inside the file. E.g.:
+`const sfConfig = require('../build/js/packages/SevenFacette-core').de.p7s1.qa.sevenfacette.config;`
+
+After that you can use the created code, e.g.:
+```
+var config = new sfConfig.types.KafkaTopicConfig();
+config.autoOffset = true;
+config.bootstrapServer = 'localhost:9092';
+```
+
+## Docker container for a single node Kafka broker
 
 After the following this page it should be possible to bring up a dockerized Kafka broker and run some easy tests. 
 
-## How to bring up the container using the compose file? 
+### How to bring up the container using the compose file? 
 
 1. Clone [this repo](https://github.com/authorjapps/zerocode-docker-factory)
 2. Go to the zerocode-docker-factory/compose dir in a terminal window
@@ -10,7 +30,7 @@ After the following this page it should be possible to bring up a dockerized Kaf
 
 This brings up both Zookeeper and Kafka server/broker
 
-## How to check the status of Kafka and Zookeeper?
+### How to check the status of Kafka and Zookeeper?
 
 When you run the command docker ps you should see something like the following
  
@@ -26,7 +46,7 @@ See under the "NAMES" column(right hand ride) above, for `compose_kafka_1` as co
 and the "PORTS" column to see which port the container is listening to for the external listners.
 ```
 
-## Verify the port has been exposed outside docker container
+### Verify the port has been exposed outside docker container
 
 To make sure that the Kafka broker is running and the port 9092 has exposed to external client outside the docker run the following command: 
 
@@ -43,7 +63,7 @@ nc: connectx to localhost port 9093 (tcp) failed: Connection refused
 nc: connectx to localhost port 9093 (tcp) failed: Connection refused
 ```
 
-## Verify that a message can be produced to and consumed from a topic
+### Verify that a message can be produced to and consumed from a topic
 
 First we will verify that we can produce a message manually by hand.
 For that go into the container
@@ -72,7 +92,7 @@ test-XYZ
 Press Ctrl+c to stop this process and come to the command prompt
 `
 
-## Bring down the containers once you are done with your testing
+### Bring down the containers once you are done with your testing
 
 `
 docker-compose -f kafka-single-node.yml down
