@@ -43,12 +43,12 @@ CONTAINER ID  IMAGE                             PORTS                          N
 
 Note-
 See under the "NAMES" column(right hand ride) above, for `compose_kafka_1` as container name
-and the "PORTS" column to see which port the container is listening to for the external listners.
+and the "PORTS" column to see which port the container is listening to for the external listeners.
 ```
 
-### Verify the port has been exposed outside docker container
+### Verify the port has been exposed outside the docker container
 
-To make sure that the Kafka broker is running and the port 9092 has exposed to external client outside the docker run the following command: 
+To make sure that the Kafka broker is running and the port 9092 has exposed to an external client outside the docker run the following command: 
 
 ```
 nc -vz localhost 9092
@@ -65,7 +65,7 @@ nc: connectx to localhost port 9093 (tcp) failed: Connection refused
 
 ### Verify that a message can be produced to and consumed from a topic
 
-First we will verify that we can produce a message manually by hand.
+First, we will verify that we can produce a message manually by hand.
 For that go into the container
 
 `
@@ -77,13 +77,13 @@ Now you can produce a message to a topic, here we use a topic with the name test
 
 `
 echo "test-XYZ" | kafka-console-producer --broker-list kafka:29092 --topic test
-If you see no error means, it might been produced correctly
+If you see no error means, it might be produced correctly
 
 If you see the following warning you can ignore them and try to send the message again: 
 >[2020-10-14 06:55:10,290] WARN [Producer clientId=console-producer] Error while fetching metadata with correlation id 1 : {test=LEADER_NOT_AVAILABLE} (org.apache.kafka.clients.NetworkClient)
 `
 
-For consuming a message from a topic, like test
+For consuming a message from a topic, like a test
 
 `
 root@4e2d04972db8:/# kafka-console-consumer --bootstrap-server kafka:29092 --topic test --from-beginning
