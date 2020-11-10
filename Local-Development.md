@@ -5,10 +5,12 @@ If you want to develop 7Facette you have to do the following setup steps.
    2. modify build.gradle file in core module. Define a version in line 118 like the pattern: "v1.0.0"
    3. comment out line 120
    4. modify build.gradle file in web module. Define a version in line 118 like the pattern: "v1.0.0"
-   5. comment out line 120
+   5. comment out line ~120
    6. on the root execute: gradle clean build -x test 
-   7. if the build was successful you should see a core-jvm-1.0.0.jar under core -> build -> libs
-   8. execute gradle task: publishJvmPublicationToMavenLocal
+   7. the first build will be failed - you have no core version in your local maven
+   8. execute gradle task: publishJvmPublicationToMavenLocal in core module
+   9. on the root or web module execute: gradle clean build -x test 
+
 
 Now you are able to bind the builded dependency from your local maven and can check the functionality and so on. 
 
