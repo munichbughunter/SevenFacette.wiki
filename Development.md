@@ -5,4 +5,8 @@ Based on the [PageObject-Pattern](https://webdriver.io/docs/pageobjects.html) yo
 So you can manage all your connected testing-enviroments with the `facetteConfig.yml`-file. 
 _See more about the configuration options under [[Configuration|Configuration]]_
 
+#Package Structure
+Based on the idea of a [reusable test automation architecture (german)](https://www.maibornwolff.de/blog/aufbau-einer-wiederverwendbaren-testautomatisierungs-architektur) we have actually 3 main packages.
+
+
 
