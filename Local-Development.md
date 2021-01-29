@@ -9,7 +9,6 @@ If you want to develop 7Facette you have to do the following setup steps.
    6. on the root execute: gradle clean build -x jsNodeTest 
    7. the first build will be failed - you have no core version in your local maven
    8. execute gradle task: publishJvmPublicationToMavenLocal in core module
-   9. on the root or web module execute: gradle clean build -x test 
 
 
 Now you are able to bind the builded dependency from your local maven and can check the functionality and so on. 
