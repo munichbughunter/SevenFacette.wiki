@@ -3,5 +3,6 @@ On this page you get a overview how the framework works. <!-- Feel free to parti
 
 Based on the [PageObject-Pattern](https://webdriver.io/docs/pageobjects.html) you can set for each application a client-object that is connected with your specified yml configuration for this interface. 
 So you can manage all your connected testing-enviroments with the `facetteConfig.yml`-file. 
+_See more about the configuration options under [[Configuration|Configuration]]_
 
 
