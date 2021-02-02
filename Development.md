@@ -7,6 +7,9 @@ _See more about the configuration options under [[Configuration|Configuration]]_
 
 # Package Structure
 Based on the idea of a [reusable test automation architecture (german)](https://www.maibornwolff.de/blog/aufbau-einer-wiederverwendbaren-testautomatisierungs-architektur) we have actually 3 main packages.
+![Package Diagram](file:///C:/Users/StellaB/Downloads/7Facette.png)
+
+
 
 
 
