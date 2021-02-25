@@ -27,6 +27,8 @@ Therefore it is more difficult to support or extend.
 This wiki contains the following pages:
 
   * [[Introduction|Home]] - This page
+  * [[JVM|JVM]]
+  * [[JS|JS]]
   * [[Getting Started|Getting-Started]]
   * [[Configuration|Configuration]]
   * [[DataBase|DataBase]]
