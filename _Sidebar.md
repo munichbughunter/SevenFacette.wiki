@@ -1,6 +1,6 @@
   * [[Introduction|Home]]
   * [[JVM|JVM]]
-  * [[JS|JS]]
+  * [[7Facette-for-JS|7Facette-for-JS]]
   * [[Getting Started|Getting-Started]]
   * [[Configuration|Configuration]]
   * [[DataBase|DataBase]]
