@@ -1,1 +1,1 @@
-  * [[JS_Configuration|JS_Configuration]]
+  * [[Configuration-for-JS|Configuration-for-JS]]
