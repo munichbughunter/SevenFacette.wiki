@@ -1,4 +1,6 @@
-# Getting Started with 7Facette for JS
+# Getting Started
+
+## Installation
 
 To install the core module you have to execute the following command:
 
