@@ -27,6 +27,7 @@ Therefore it is more difficult to support or extend.
 This wiki contains the following pages:
 
   * [[Introduction|Home]] - This page
+  * [[Development|Development]]
   * [[7Facette-for-JVM|7Facette-for-JVM]]
   * [[7Facette-for-JS|7Facette-for-JS]]
   * [[Frequently Asked Questions|FAQ]]
