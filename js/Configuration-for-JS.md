@@ -1,1 +1,1 @@
-asdf
+Here comes the config description for the JS part
