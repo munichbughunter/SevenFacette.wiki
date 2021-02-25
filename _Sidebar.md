@@ -1,4 +1,6 @@
   * [[Introduction|Home]]
+  * [[JVM|JVM]]
+  * [[JS|JS]]
   * [[Getting Started|Getting-Started]]
   * [[Configuration|Configuration]]
   * [[DataBase|DataBase]]
