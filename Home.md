@@ -27,11 +27,6 @@ Therefore it is more difficult to support or extend.
 This wiki contains the following pages:
 
   * [[Introduction|Home]] - This page
-  * [[JVM|JVM]]
+  * [[7Facette-for-JVM|7Facette-for-JVM]]
   * [[7Facette-for-JS|7Facette-for-JS]]
-  * [[Getting Started|Getting-Started]]
-  * [[Configuration|Configuration]]
-  * [[DataBase|DataBase]]
-  * [[Kafka|Kafka]]
-  * [[HTTP|HTTP]]
   * [[Frequently Asked Questions|FAQ]]
