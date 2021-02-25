@@ -1,1 +1,1 @@
-  * [[test|Hello]]
+  * [[Configuration_js|Configuration]]
