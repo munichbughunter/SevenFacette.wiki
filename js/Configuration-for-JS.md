@@ -1,1 +1,34 @@
-Here comes the config description for the JS part
+# 7Facette Configuration
+
+## Configuration File
+
+7Facette provides the possibility of using configuration files. In your config folder create a file called facetteConfig.json. This JSON-File has the following structure:
+
+```
+{
+    "sevenFacette": {
+        "http": {
+            "clients": {
+                "clientName": {
+                    "url": {
+                        "baseUrl": "[[BASE_URL]]",
+                        "protocol": "https/http"
+                    }
+                }
+            }
+        }
+    }
+}
+```
+
+## Environments - using different files
+
+If multiple environments exist, different configuration files can be created - one for each environment. To use different files set an environment variable FACETTE_CONFIG with the corresponding filename as value. By this, the chosen file will be used.
+
+## Environment variables
+
+In different cases, it is recommended to use environment variables, e.g. for usernames and passwords. You can use these variables by typing 
+```
+[[variableName]] like this: "baseUrl": "[[BASE_URL]]"
+```
+inside the JSON file. There is also the possibility to use default values as a fallback. They are inside the square brackets separated from the variable name by pipes [[variableName || fallback value]].
