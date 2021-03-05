@@ -31,4 +31,4 @@ In different cases, it is recommended to use environment variables, e.g. for use
 ```
 [[variableName]] like this: "baseUrl": "[[BASE_URL]]"
 ```
-inside the JSON file. There is also the possibility to use default values as a fallback. They are inside the square brackets separated from the variable name by pipes [[variableName || fallback value]].
+inside the JSON file. There is also the possibility to use default values as a fallback. They are inside the square brackets separated from the variable name by pipes ```[[variableName || fallback value]]```.
