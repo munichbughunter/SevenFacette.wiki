@@ -1,6 +1,6 @@
 ## General setup
 Create a class for your client. This class represents the technical logic of the system. So if multiple (micro-)services exist create one client per service. Or if the API has logical subdivisions one class can be created per subdivision.
-Create a property for the GenericRestClient.
+Create a property for the GenericHttpClient.
 
 ## Configuration
 ### Configuration files
