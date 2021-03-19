@@ -30,13 +30,13 @@ If multiple environments exist, different configuration files can be created - o
 
 ## Log Levels
 
-7Facette provides the following log levels: 
+7Facette provides the following log levels with colour codes: 
 ```
 NONE (default)
-ERROR
-WARN
-INFO
-DEBUG
+ERROR (red)
+WARN  ()
+INFO  ()
+DEBUG ()
 ```
 
 ## Environment variables
