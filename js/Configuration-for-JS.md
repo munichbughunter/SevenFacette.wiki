@@ -31,11 +31,12 @@ If multiple environments exist, different configuration files can be created - o
 ## Log Levels
 
 7Facette provides the following log levels: 
-> NONE (default)
-> ERROR
-> WARN
-> INFO
-> DEBUG
+> 
+NONE (default)
+ERROR
+WARN
+INFO
+DEBUG
 
 ## Environment variables
 
