@@ -7,6 +7,9 @@
 ```
 {
     "sevenFacette": {
+        "log": {
+            "level": "INFO"
+        },
         "http": {
             "clients": {
                 "clientName": {
@@ -24,6 +27,15 @@
 ## Environments - using different files
 
 If multiple environments exist, different configuration files can be created - one for each environment. To use different files set an environment variable FACETTE_CONFIG with the corresponding filename as value. By this, the chosen file will be used.
+
+## Log Levels
+
+7Facette provides the following log levels: 
+> NONE (default)
+> ERROR
+> WARN
+> INFO
+> DEBUG
 
 ## Environment variables
 
