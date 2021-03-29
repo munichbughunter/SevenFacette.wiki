@@ -27,36 +27,56 @@ sevenFacette:
       password: '[[ Password_as_Environment_Variable ]]'
       autoCommit: false
       stopOnError: true
+
+// And then you can create the database connection in this way: 
+Database database = DFactory.createDatabase("db2");
 ```
 
-
-```JVM
-DConfig dbConfig = new DConfig();
-dbConfig.setDbDriver("DB_DRIVER");
-dbConfig.setDbUrl("DB_URL");
-dbConfig.setDbUser("DB_USER");
-dbConfig.setDbPW("DB_PW");
+### Configuration via Code
+```
+DatabaseConfig dbConfig = new DatabaseConfig(url, driver, user, password, autoCommit, stopOnError);
+Database database = DFactory.createDatabase(dbConfig)
 ```
 
-### Execute DbStatements
+## SqlStatement
 
-The DbStatements class encapsulates any type of SQL statements. The related single objects are respectively treated as a block of statements. This means that if a DbStatements object contains more than one single statement, that these statements have to be executed directly one after the other. If detached statements are needed, use also multiple DbStatements objects.
+The SqlStatement is a form of database statement that is precompiled in the database system without values and only needs to be provided with the desired values. This has the advantage that repeated statements, especially in loops, can be executed considerably faster.
 
-```JVM
-DbStatements sqlStatements = new DbStatements();
-sqlStatements.add("SQL-Statement 1;");
-sqlStatements.add("SQL-Statement 2;");
- 
-Execute sql queries without getting back a result set. Like Insert, Update and Delete statements
+### SqlStatement Handling
 
-dbConfig.executeQuery(sqlStatements);
-
-or when you expect a result set when you execute a Select statements 
-
-List<Map<String, Object>> dbResultSet = dbConfig.executeQuery(sqlStatements); 
+```
+// Create a new basic SqlStatement
+SqlStatement sqlStatement = new SqlStatement("SELECT * FROM person WHERE name = ? AND age = ?");
+// Replace the placeholder, pay attention to the order!
+sqlStatement.replaceAllePlaceholder("Peter", 25);
+// Validate if the statement contains any placeholder: 
+sqlStatement.validatePreparedStatement()
 ```
 
-### ScriptReader
+You can create a statement object and replace all placeholder within one line. 
+```
+// Create a new SqlStatement and replace all placeholder
+SqlStatement sqlStatement = new SqlStatement("SELECT * FROM person WHERE name = ? AND age = ?", "Peter", 25);
+```
+
+Execute a sql query without getting back a result set. Like Insert, Update and Delete statement
+
+```
+database.executeSqlStatement(sqlStatement);
+```
+
+or you can get back a result set as Entity or as JSON when you execute a Select statement. 
+
+```
+// Resultset as Entity 
+Person persons = database.executeSqlStatement(sqlStatement, Person.class);
+
+// Resultset as JSON 
+JSONArray json = database.executeSqlStatement(sqlStatement);
+```
+
+(Deprecated with version 2.0)
+## ScriptReader
 
 The sql ScriptReader is used to generate DbStatements objects out of sql files. To generate a DbStatements object, initialize ScriptReader with the respective path of the SQL script and generate the DbStatement object by executing the getStatements(sqlScript: String) method. Pass the full name of the script here as a parameter. 
 
