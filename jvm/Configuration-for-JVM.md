@@ -54,6 +54,17 @@ sevenFacette
     keyValuePairs
 ```
 
+### Log Levels
+
+7Facette provides the following log levels with colour codes: 
+```
+NONE (default)
+ERROR (red)
+WARN  (yellow)
+INFO  (white)
+DEBUG (white)
+```
+
 ### Environments - using different files
 If multiple environments exist, different configuration files can be created - one for each environment. To use different files set an environment variable FACETTE_CONFIG with the corresponding filename as value. By this, the chosen file will be used.
 
