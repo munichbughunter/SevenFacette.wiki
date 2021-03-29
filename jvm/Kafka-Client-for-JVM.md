@@ -20,58 +20,62 @@ This quick tour works with the following versions:
 
 # Configuration
 
-## KConfig
+## Configuration via YML
 
-The KConfig holds the basic Kafka configuration properties.
+The configuration in the YML file looks like the following for a consumer.
 
-* bootstrapServer: 'localhost:9092'
-* autoOffset: 'earliest' or 'latest'
-* maxConsumingTime: 5L - Means the consumer should poll max five seconds for new messages
-* saslConfig: default true. You can set it to false 
-* saslMechanism: 'SCRAM-SHA-256'
-* kafkaUser: 'username'
-* kafkaPW: 'password' or 'token'
-* kafkaProtocol: 'SASL_SSL' or 'PLAIN_TEXT'
+```
+sevenFacette:
+  kafka:
+    bootstrapServer: localhost-kafka.de:9192
+    consumer:
+      topic1:
+        useSASLAuthentication: true // default is false
+        autoOffset: latest
+        readIsolationLevel: READ_COMMITTED
+        saslUsername: username
+        saslPassword: '[[SASL_PASSWORD]]'
 
-```JVM
-KConfig basicKafkaConfig = new KConfig(); 
-kafkaConfig.setAutoOffset("AUTO_OFFSET");
-kafkaConfig.setBootstrapServer("BOOT_STRAP_SERVER");
-kafkaConfig.setMaxConsumingTime(5L);
-kafkaConfig.setSaslMechanism("SASL_MECHANISM");
-kafkaConfig.setKafkaUser("KAFKA_SASL_USERNAME");
-kafkaConfig.setKafkaPW("KAFKA_SASL_PASSWORD");
-kafkaConfig.setKafkaProtocol("KAFKA_PROTOCOL");
+// And then you can create the consumer based on the name in the configuration with the auto start flag true in this way: 
+KConsumer myConsumer = KFactory.createKConsumer("topic1", true);
 ```
 
-## KTableTopicConfig
+## Configuration via Code
 
-The KTableTopicConfig holds the KConfig configuration plus the specific table topic.
+The KafkaTopicConfig holds the Kafka configuration properties.
 
-* topic: 'topicName'
+* useSASLAuthentication: true or false - Default value is false
+* saslMechanism: SCRAM-SHA-256
+* saslUsername: kafkaUser
+* saslPassword: password or token
+* autoOffset: earliest or latest
+* maxConsumingTime: 5L - Means the consumer should poll max five seconds for new messages
+* kafkaProtocol: SASL_SSL or PLAIN_TEXT
+* bootstrapServer: localhost:9092
+* groupID: groupId - Default value es empty
+* readIsolationLevel: READ_COMMITTED or READ_UNCOMMITTED - Default is set to READ_UNCOMMITTED
+* autoCommit: true or false - Default is set to false
+* autoCommitInterval: Default value is 0
+* topicName: Name of the topic
 
-```JVM
-KTableTopicConfig tableTopicConfig = new KTableTopicConfig(kafkaConfig);
-tableTopicConfig.setKafkaTopic("INGEST_TOPIC");
+```
+KafkaTopicConfig kafkaConfig = new KafkaTopicConfig(false, "", "", "", "latest", 10, "", "kafka:1234", "", READ_COMMITTED, false, 0, "topicName");
+            
 ```
 
 # Consuming and Producing
 
 ## KConsumer
 
-The KConsumer can be created via KTableTopicConfig or directly via the KFactory. Based on the maxConsumingTime (KConfig property) the consumer will poll for records on the defined topic. 
+The KConsumer can be created via the KFactory. Based on the maxConsumingTime the consumer will poll for records on the defined topic. 
 
 ```JVM
-KConsumer consumer = tableTopicConfig.createKConsumer(true);
-
-or 
-
-KConsumer consumer = KFactory.createKConsumer(tableTopicConfig, true);
+KConsumer consumer = KFactory.createKConsumer(kafkaTopicConfig, true);
 ```
 
 When the flag autoStart is set to false you have to start the KConsumer manually. 
 ```JVM
-KConsumer consumer = tableTopicConfig.createKConsumer(false);
+KConsumer consumer = KFactory.createKConsumer(kafkaTopicConfig, false);
 consumer.consume();
 ```
 
@@ -83,23 +87,23 @@ The consumer returns KRecords. KRecords holds the consumed data.
 * offset
 * partition
 
-The method getMessages() returns all consumed records as ConcurrentLinkedQueue<KRecord>.
+The method getKRecords() returns all consumed records as ConcurrentLinkedQueue<KRecord>.
 ```JVM
-consumer.getMessages()
+consumer.getKRecords()
 ```
 
 ### Get message count
 
 Returns the count of the consumed messages.
 ```JVM
-consumer.getMessageCount()
+consumer.getKRecordsCount()
 ```
 
 ### Get last message
 
 Returns the last consumed message as String. 
 ```JVM
-consumer.getLastMessage()
+consumer.getLastKRecord()
 ```
 
 ### Wait for message
@@ -107,24 +111,41 @@ consumer.getLastMessage()
 The consumer is running in a coroutine that means your testing code will not be blocked. To get a point where you wanna have your messages you can wait for the message. The consumer will check if there are messages and returns true or false. Here the consumer will wait max 5 seconds for the messages. After that it will stop consuming.
 
 ```JVM
-consumer.waitForMessage(5000)
+consumer.waitForKRecords(5000)
+```
+
+### Wait for KRecords count
+
+You can wait until the consumer has expected message count consumed in a given time.
+
+
+```JVM
+consumer.waitForKRecordsCount(5, 1000);
+```
+
+### Get records filtered by key
+
+```JVM
+consumer.filterByKey("pattern", 2000);
+```
+
+### Get records filtered by value
+
+```JVM
+consumer.filterByValue("pattern", 2000);
 ```
 
 ## KProducer
 
-The KProducer provides a single method for sending new messages to a previously configured Kafka topic. It can also be created via KTableTopicConfig or directly via the KFactory.  
+The KProducer provides a single method for sending new messages to a previously configured Kafka topic. It can also be created via the KFactory.  
 
 ```JVM
-KProducer autoFlushProducer = producerTableConfig.createKProducer(true);
-
-or 
-
 KProducer myProducer = KFactory.createKProducer(producerTableConfig, true); 
 ```
 
 When the flag autoSend is set to false you have to flush the KProducer manually. 
 ```JVM
-KProducer manualFlushProducer = producerTableConfig.createKProducer(false);
+KProducer manualFlushProducer = KFactory.createKProducer(producerTableConfig, false); 
 manualFlushProducer.send("My cool test message");
 manualFlushProducer.flush()
 
