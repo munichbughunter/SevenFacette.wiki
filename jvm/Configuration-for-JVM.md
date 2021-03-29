@@ -4,6 +4,8 @@
 
 ```
 sevenFacette
+  log:
+    level
   http:
     clients:
       clientName:
@@ -24,23 +26,30 @@ sevenFacette
   Kafka:
     bootstrap
     consumer:
-      - name
+      topicname:
         useSASLAuthentication
         saslUsername
         saslPassword
+        autoOffset
+        readIsolationLevel
     producer:
-        - name
+      topicname:
         useSASLAuthentication
         saslUsername
         saslPassword
+        autoOffset
   database:
-    - name
+    name:
       url
       driver
-  - application:
-    - resources:
-      name
-      path
+      user
+      password
+      autoCommit
+      stopOnError
+  application:
+    resources:
+      - name
+        path
   custom:
     keyValuePairs
 ```
