@@ -16,7 +16,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'de.p7s1.qa.sevenfacette:core-jvm:1.0.2'
-    implementation 'de.p7s1.qa.sevenfacette:web-jvm:1.0.2'
+    implementation 'de.p7s1.qa.sevenfacette:core-jvm:1.1.2'
+    implementation 'de.p7s1.qa.sevenfacette:web-jvm:1.1.2'
 }
 ```
