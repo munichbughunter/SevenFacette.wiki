@@ -1,5 +1,8 @@
 ## Getting Binaries
-Binaries and dependency information for Maven, Gradle and others can be found at https://bintray.com/p7s1qa/sevenfacette-jvm.
+Binaries and dependency information for Maven, Gradle and others can be found at 
+```
+https://bintray.com/p7s1qa/sevenfacette-jvm.
+```
 
 Example for Gradle:
 ### Gradle
@@ -13,7 +16,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'de.p7s1.qa.sevenfacette:core-jvm:0.5.3'
-    implementation 'de.p7s1.qa.sevenfacette:web-jvm:0.5.3'
+    implementation 'de.p7s1.qa.sevenfacette:core-jvm:1.0.2'
+    implementation 'de.p7s1.qa.sevenfacette:web-jvm:1.0.2'
 }
 ```
