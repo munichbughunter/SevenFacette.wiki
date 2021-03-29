@@ -1,7 +1,7 @@
 ## Getting Binaries
-Binaries and dependency information for Maven, Gradle and others can be found at 
+Binaries and dependency information for Maven, Gradle and others can be found at: 
 ```
-https://bintray.com/p7s1qa/sevenfacette-jvm.
+https://bintray.com/p7s1qa/sevenfacette-jvm
 ```
 
 Example for Gradle:
