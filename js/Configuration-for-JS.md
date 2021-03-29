@@ -75,9 +75,9 @@ If multiple environments exist, different configuration files can be created - o
 ```
 NONE (default)
 ERROR (red)
-WARN  ()
-INFO  ()
-DEBUG ()
+WARN  (yellow)
+INFO  (white)
+DEBUG (white)
 ```
 
 ## Environment variables
