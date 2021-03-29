@@ -75,8 +75,7 @@ Person persons = database.executeSqlStatement(sqlStatement, Person.class);
 JSONArray json = database.executeSqlStatement(sqlStatement);
 ```
 
-(Deprecated with version 2.0)
-## ScriptReader
+## ScriptReader (Deprecated with version 2.0)
 
 The sql ScriptReader is used to generate DbStatements objects out of sql files. To generate a DbStatements object, initialize ScriptReader with the respective path of the SQL script and generate the DbStatement object by executing the getStatements(sqlScript: String) method. Pass the full name of the script here as a parameter. 
 
