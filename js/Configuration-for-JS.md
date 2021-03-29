@@ -10,15 +10,56 @@
         "log": {
             "level": "INFO"
         },
-        "http": {
+         "http": {
             "clients": {
-                "clientName": {
+                "testClient": {
                     "url": {
-                        "baseUrl": "[[BASE_URL]]",
-                        "protocol": "https/http"
+                        "baseUrl": "conduit.productionready.io/api",
+                        "protocol": "https"
                     }
                 }
             }
+        },
+        "kafka": {
+            "bootstrapServer": "localhost:9092",
+            "consumer": {
+                "testConsumer": {
+                    "useSASLAuthentication": false,
+                    "autoOffset": "earliest",
+                    "topicName": "test", 
+                    "maxConsumingTime": 60000
+                },
+                "topic2": {
+                    "autoOffset": "earliest",
+                    "bootstrapServer": "development-kafka.de:9191"
+                }
+            },
+            "producer": {
+                "testProducer": {
+                    "useSASLAuthentication": false,
+                    "autoOffset": "latest",
+                    "topicName": "test"
+                }
+            }
+        },
+        "application": {
+            "resources": [
+                {
+                    "name": "db1",
+                    "path": "/database/db1/"
+                },
+                {
+                    "name": "postgres",
+                    "path": "/database/db2/"
+                },
+                {
+                    "name": "testdb",
+                    "path": "/rest/db3/"
+                }
+            ]
+        },
+        "custom": {
+            "test": "test"
         }
     }
 }
