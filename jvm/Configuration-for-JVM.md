@@ -61,7 +61,7 @@ If multiple environments exist, different configuration files can be created - o
 It is possible to combine multiple configuration files. This can be useful if you have different test environments. You can combine elements that vary between the environments with elements that stay stable. To import another file just write `@import(filename.yml)` at the desired position. This can be done at any depth and in any position. Take in mind that the spaces and indentations also need to be inserted in the imported files.
 
 ### Environment properties
-In different cases, it is recommended to use environment properties, e.g. for usernames and passwords. You can use these variables by typing `[[variableName]]` inside the YAML file. There is also the possibility to use default values as a fallback. They are inside the square brackets separated from the variable name by pipes  `[[variableName || fallback value]]`.
+In different cases, it is recommended to use environment properties, e.g. for usernames and passwords. You can use these variables by typing `'[[variableName]]'` inside the YAML file. There is also the possibility to use default values as a fallback. They are inside the square brackets separated from the variable name by pipes  `[[variableName || fallback value]]`.
 
 
 ## Spring Boot Configuration
