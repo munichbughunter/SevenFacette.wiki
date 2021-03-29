@@ -1,14 +1,34 @@
-## Getting Started
+# Getting Started
 
-7Facette uses the standard database connectivity API (JDBC) to provide easy database access with a db script reader for reading and parsing sql files. The DbStatements class acts as a glue model.
+7Facette uses the standard database connectivity API (JDBC) to provide easy database access. You can create use prepared statements, which represents the SqlStatement object or you can read and parse your sql files. 
 
-### DConfig
-Holds the basic Database configuration parameter
-* dbDriver - Database driver
-* dbUrl - Database url
-* dbUser - Database user
-* dbPW - Database password
+## DatabaseConfig
+
+Holds the basic Database configuration parameter:
+
+* url - Database url
+* driver - Database driver
+* use - Database user
+* password - Database password
 * autoCommit - Auto commit after execution, default value is true 
+* stopOnError - Stops execution when error occurs, default value is false
+
+### Configuration via YML
+
+The configuration in the YML file looks like the following for a DB2 example.
+
+```
+sevenFacette:
+  database:
+    db2:
+      url: jdbc:h2:mem:demo;DB_CLOSE_DELAY=-1
+      driver: org.h2.Driver
+      user: username
+      password: '[[ Password_as_Environment_Variable ]]'
+      autoCommit: false
+      stopOnError: true
+```
+
 
 ```JVM
 DConfig dbConfig = new DConfig();
