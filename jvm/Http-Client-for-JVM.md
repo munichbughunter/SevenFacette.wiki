@@ -102,7 +102,7 @@ config.setProxy(proxy);
 ```
 
 ## Requests
-Currently GET, POST, PUT, and DELETE requests are supported.
+Currently GET, HEAD, POST, PUT, PATCH and DELETE requests are supported.
 You can send
 * Strings (including graphQL, JSON, XML)
 * Byte Array
